@@ -4,7 +4,7 @@
 ### [Java](https://github.com/0722WonJun/nokbeondev.github.io/wiki/Java), [Ruby](https://github.com/0722WonJun/nokbeondev.github.io/wiki/Ruby)
 
 ## Frameworks
-### Spring, Ruby On Rails
+### Spring, 
 
 ## Coding Test
 
